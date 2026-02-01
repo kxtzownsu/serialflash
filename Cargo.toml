@@ -1,0 +1,19 @@
+[package]
+name = "serialflash"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ansi-colors = "0.3.0"
+procfs = "0.18.0"
+serialport = "4.8.1"
+users = "0.11.0"
+
+
+[[bin]]
+name = "serialflash-server"
+path = "src/server.rs"
+
+[[bin]]
+name = "serialflash-client"
+path = "src/client.rs"
